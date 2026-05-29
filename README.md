@@ -38,8 +38,12 @@ npm run preview
 
 ## Публикация на GitHub Pages
 
-1. В репозитории откройте **Settings → Pages** и выберите источник **GitHub Actions**.
-2. При пуше в ветку `main` workflow `.github/workflows/deploy.yml` соберёт и опубликует сайт.
+1. Откройте [Settings → Pages](https://github.com/Akhmak/Resume/settings/pages).
+2. В блоке **Build and deployment → Source** выберите **Deploy from a branch**.
+3. **Branch:** `gh-pages`, папка **`/ (root)`** → **Save**.
+4. После первого успешного workflow во вкладке **Actions** сайт будет доступен по ссылке выше.
+
+Если деплой упал с ошибкой `404` / `Failed to create deployment` — Pages ещё не включены; выполните шаги 1–3.
 
 ## Стек
 
