@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>John — Creative Technologist</title>
+    <script>
+      ;(function () {
+        var segment = 1
+        var base = '/Resume/'
+        var l = window.location
+        l.replace(base + '?' + segment + '=' + l.pathname.slice(base.length).replace(/&/g, '~and~') + (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') + l.hash)
+      })()
+    </script>
+  </head>
+  <body></body>
+</html>
